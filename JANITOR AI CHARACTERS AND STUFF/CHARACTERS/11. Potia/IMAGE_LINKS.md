@@ -6,6 +6,16 @@ Raw GitHub links used in `bio.html`. Images live in `.images/`.
 
 - `main.png` — https://raw.githubusercontent.com/jaizeiam/CHARACTERS/main/JANITOR%20AI%20CHARACTERS%20AND%20STUFF/CHARACTERS/11.%20Potia/.images/main.png
 
+## Section panels
+
+- Arrival — `potia_08.jpg`
+- House Rules — `potia_02.jpg`
+- The Woman — `potia_11.jpg` + at home `potia_05.jpg`
+- Ink & Metal — `potia_07.jpg` + tattoo tab `potia_01.jpg`
+- Her Appetite — `potia_06.jpg`
+- From Her Mouth — `potia_09.jpg`
+- Three Doors — `potia_04.jpg` (Spare Room), `potia_10.jpg` (Hallway), `potia_03.jpg` (Front Door)
+
 ## Gallery — THE HOUSE TOUR (11 frames, all uncropped 9:16)
 
 01. `potia_01.jpg` — SALT & THORNS — https://raw.githubusercontent.com/jaizeiam/CHARACTERS/main/JANITOR%20AI%20CHARACTERS%20AND%20STUFF/CHARACTERS/11.%20Potia/.images/potia_01.jpg
@@ -20,4 +30,4 @@ Raw GitHub links used in `bio.html`. Images live in `.images/`.
 10. `potia_10.jpg` — STAIRS, 3 A.M. — https://raw.githubusercontent.com/jaizeiam/CHARACTERS/main/JANITOR%20AI%20CHARACTERS%20AND%20STUFF/CHARACTERS/11.%20Potia/.images/potia_10.jpg
 11. `potia_11.jpg` — CLOSING TIME — https://raw.githubusercontent.com/jaizeiam/CHARACTERS/main/JANITOR%20AI%20CHARACTERS%20AND%20STUFF/CHARACTERS/11.%20Potia/.images/potia_11.jpg
 
-Gallery uses background-image tiles (Janitor strips `<img>` on live bio pages for readers). Do not add `main.png` to the gallery: it is 2:3 and breaks the uniform lineup.
+All images use background-image tiles (Janitor strips `<img>` on live bio pages for readers). `main.png` is only the hero; it is not in the gallery because it is 2:3 and would break the uniform 9:16 lineup.
