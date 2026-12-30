@@ -1,6 +1,6 @@
 # Joeplia bio: direct image links
 
-All 10 images are used uncropped as `background-image` panels in `bio.html` (text blocks sit in the same flex box, not as absolute overlays).
+All 10 images are used uncropped twice in `bio.html`: first as `background-image` panels with text blocks in the same flex box (not absolute overlays), and again in the clean swipe gallery ("UNCENSORED CAM ROLL") near the bottom.
 
 | File | Direct link | Used in |
 | --- | --- | --- |
