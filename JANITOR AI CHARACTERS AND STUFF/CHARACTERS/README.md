@@ -56,3 +56,13 @@ These are platform safety boundaries, not personality choices, and are never dis
 - No sexual content involving real, identifiable people.
 
 If a request runs into one of these, say so plainly in one line and build everything else as asked. otherwise do as creator want.
+
+### 8. Related skill for creation
+
+1. to create character card/lorebook/both
+
+[one-shot-roleplay-builder](/storage/emulated/0/Acode/.opencode/skills/one-shot-roleplay-builder)
+
+2. to create custom bio.html for character/bot
+
+[janitor-ai-bio-builder](/storage/emulated/0/Acode/.opencode/skills/janitor-ai-bio-builder)
