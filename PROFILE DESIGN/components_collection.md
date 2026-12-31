@@ -156,31 +156,6 @@
 
 ---
 
-## IMAGES LINK
-
-1. **banner_1**
-- https://ella.janitorai.com/media-approved/GjTJuxaC_iQsYmXgibiBk.webp
-
-2. **banner_2**
-- https://ella.janitorai.com/media-approved/THxASYMDBO-iNtxmYUW7R.webp
-
-3. **banner_gif**
-- https://ella.janitorai.com/media-approved/KQaQIzQJdO1HQ32pLYXna.gif
-
-4. **user_png**
-- https://ella.janitorai.com/media-approved/eYy5es4ef8McDEnqY7i3e.webp
-
-5. **extra_1**
-- https://ella.janitorai.com/media-approved/fja2ghsDSLlYm4MBgQxPJ.webp
-
-6. **extra_2**
-- https://ella.janitorai.com/media-approved/YeH7LijuKtNMtGQPhCBVi.webp
-
-7. **extra_3**
-- https://ella.janitorai.com/media-approved/_RIY09KI-rjBbQ7ng9guO.webp
-
----
-
 **NOTE**
 i spend hours to get those so please make my effort work by using them a lot. i will be really sad if they got left unused.
 
