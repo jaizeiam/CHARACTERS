@@ -155,4 +155,11 @@
 14. .pp-uc-options-menu-item
 
 ---
-**i spend hours to get those so please make my effort work**
+
+**NOTE**
+i spend hours to get those so please make my effort work by using them a lot. i will be really sad if they got left unused.
+
+you can see janitor default layout at
+PROFILE DESIGN/.janitor_default_profile_layout/
+
+make something that are completely from. not even the ui layout, placement can be the same. make something that look like more of a web page than generic social profile page (unless i ask you to)
