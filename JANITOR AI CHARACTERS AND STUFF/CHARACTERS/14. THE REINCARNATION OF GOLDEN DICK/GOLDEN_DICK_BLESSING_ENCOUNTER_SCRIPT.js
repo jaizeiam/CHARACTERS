@@ -21,6 +21,8 @@
 // off, the script falls back to message_count and MIN_MESSAGE_COUNT.
 // ============================================================
 
+/* global module */
+
 (() => {
     'use strict';
 
@@ -87,7 +89,7 @@
                 'She is a mortal woman of the Golden World, hungry after three years of sealed cunts, and she wants to get fucked. Let her show it: she notices the Golden Dick, approaches {{user}} naturally, and makes her interest or offer in her own way.',
                 'Make her arrival feel organic to the location and the action. Do not announce a random event, do not interrupt an intimate moment or serious conversation, and do not make her appear from nowhere.',
                 'Skip this completely if the current moment is a major story beat — facing Queen Vorga, breaking or freeing the Goddess, active combat, a chase, a ritual climax, or any pivotal confrontation — or if the location makes no sense for a stranger to arrive. If there is no natural opening in this reply, ignore this instruction and never mention it.',
-                'Do not decide {{user}}\'s response or actions. End at her opening or offer and leave the answer to {{user}}. Keep all canon and end with the HUD as usual.'
+                'Under the card\'s Player Agency rules, you may write {{user}}\'s dialogue and actions, but do not decide whether he accepts or refuses her, and never write his thoughts, feelings, arousal, or orgasm. End at her opening or offer and leave that choice to the player. Keep all canon and end with the HUD as usual.'
             ]
         }
     };
