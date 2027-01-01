@@ -2,17 +2,23 @@
 // ============================================================
 // A small companion script for THE REINCARNATION OF GOLDEN DICK.
 //
-// It does NOT edit the character card. On each generation it:
+// It does NOT edit the character card. On each eligible reply it:
 //   1. removes its own old block (if any),
-//   2. checks the chat state,
-//   3. once message_count passes 5, rolls a 30% chance after
-//      every user message,
+//   2. counts user turns in context.state (when Chat state is on),
+//   3. once enough user turns have passed, rolls a 30% chance using
+//      context.chat.luck, which stays the same when a reply is
+//      regenerated,
 //   4. on a hit, appends a small guidance block telling the AI
 //      to introduce a natural adult NPC woman who wants to get
 //      fucked.
 //
+// Only new and regenerated replies count. Memory summaries,
+// suggestions, continuations, and moment openings are skipped.
 // The block is only added on a hit. On every other turn the old
 // block is stripped and the card is left untouched.
+//
+// Turn tracking uses Chat state when it is enabled. If Chat state is
+// off, the script falls back to message_count and MIN_MESSAGE_COUNT.
 // ============================================================
 
 (() => {
@@ -33,8 +39,11 @@
         // The original text in that field is always preserved.
         TARGET_FIELD: 'scenario',
 
-        // First roll happens when message_count >= 6, i.e. once the
-        // message count has passed 5.
+        // First roll happens on the third eligible user turn, matching
+        // the old "message_count >= 6" point. Needs Chat state turned on.
+        MIN_TURNS: 3,
+
+        // Fallback when Chat state is off: message_count >= 6.
         MIN_MESSAGE_COUNT: 6,
 
         // 0.30 = 30% base chance on each eligible user message.
@@ -209,20 +218,13 @@
     // 4. ENCOUNTER LOGIC
     // ------------------------------------------------------------
 
-    // Test hook: tests can set globalThis.__GOLDEN_BLESSING_RNG__ = () => 0.
-    // In Janitor this property is not set, so Math.random is used.
-    const getRandom = () => {
-        const root = typeof globalThis !== 'undefined' ? globalThis : null;
-        const override = root && root.__GOLDEN_BLESSING_RNG__;
-
-        return typeof override === 'function' ? override : Math.random;
-    };
-
-    // Always returns a number in [0, 1). Defensive against a custom RNG
-    // returning NaN, negatives, or 1.
-    const randomUnit = () => {
-        const n = Number(getRandom()());
-        if (!Number.isFinite(n)) return 0;
+    // Returns one stable random number in [0, 1) for this message.
+    // context.chat.luck stays the same across regenerate, so a failed
+    // roll cannot be retried for a different result.
+    const randomUnit = (ctx) => {
+        const luck = Array.isArray(ctx?.chat?.luck) ? ctx.chat.luck : null;
+        const n = Number(luck && luck.length ? luck[0] : NaN);
+        if (!Number.isFinite(n)) return 0.999999999;
         return Math.min(0.999999999, Math.max(0, n));
     };
 
@@ -262,15 +264,22 @@
 
     // Reads context and returns the complete guidance block plus a report.
     const buildBlock = (ctx) => {
-        const lastMessage = String(ctx?.chat?.last_message ?? '').trim();
+        const mode = ctx?.chat?.mode;
+        const isEligibleMode =
+            mode === undefined || mode === 'new' || mode === 'regenerate';
+        const lastMessage = String(ctx?.chat?.last_user_message ?? '').trim();
         const messageCount = normalizeMessageCount(ctx?.chat?.message_count);
+        const state = isObject(ctx?.state) ? ctx.state : null;
 
         const result = {
             text: '',
             fired: [],
             rolled: false,
             skipReason: '',
+            mode: mode ?? '(unset)',
             messageCount,
+            turnCount: null,
+            tracking: state ? 'chat-state' : 'message-count',
             roll: null,
             lastUserPreview: lastMessage.replace(/\s+/g, ' ').slice(0, 80)
         };
@@ -280,14 +289,32 @@
             return result;
         }
 
-        if (messageCount < normalizeMessageCount(CONFIG.MIN_MESSAGE_COUNT)) {
-            result.skipReason = 'min-messages';
+        if (!isEligibleMode) {
+            result.skipReason = `mode:${String(mode)}`;
             return result;
         }
 
         if (!lastMessage) {
             result.skipReason = 'no-user-message';
             return result;
+        }
+
+        if (state) {
+            const turns = normalizeMessageCount(state.turns) + 1;
+            state.turns = turns;
+            result.turnCount = turns;
+
+            if (turns < normalizeMessageCount(CONFIG.MIN_TURNS)) {
+                result.skipReason = 'min-turns';
+                return result;
+            }
+        } else {
+            result.turnCount = messageCount;
+
+            if (messageCount < normalizeMessageCount(CONFIG.MIN_MESSAGE_COUNT)) {
+                result.skipReason = 'min-messages';
+                return result;
+            }
         }
 
         const skip = sceneSkipReason(buildSceneText(ctx, lastMessage));
@@ -302,7 +329,7 @@
             : 0;
 
         result.rolled = true;
-        result.roll = randomUnit();
+        result.roll = randomUnit(ctx);
 
         if (result.roll >= chance) {
             return result;
@@ -355,7 +382,10 @@
 
         log('Run snapshot:', {
             target,
+            mode: built.mode,
+            tracking: built.tracking,
             messageCount: built.messageCount,
+            turnCount: built.turnCount,
             rolled: built.rolled,
             roll: built.roll,
             skipReason: built.skipReason || '(none)',
@@ -385,7 +415,10 @@
             rolled: built.rolled,
             roll: built.roll,
             skipReason: built.skipReason,
-            messageCount: built.messageCount
+            mode: built.mode,
+            tracking: built.tracking,
+            messageCount: built.messageCount,
+            turnCount: built.turnCount
         };
     };
 
