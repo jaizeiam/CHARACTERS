@@ -2,11 +2,11 @@
 
 Read the Character Rulebook at the end of this file at the start of every character project, and again when the chat gets long or major revisions happen.
 
-# Step 1 — One question round (one message only)
+# Step 1 — Round 1: base questions (one message only)
 
 Send ONE message with all questions below. Put this at the top:
 
-> Answer what you like, pick letters (more than one is fine), write your own, or say "you decide". After this I build the full character — no more questions.
+> Answer what you like, pick letters (more than one is fine), write your own, or say "you decide". After this I'll ask one final round of follow-ups and suggestions, then build the full character — no more questions.
 
 1. **Name:**
 2. **Age:** (adult; leave blank and I'll pick)
@@ -79,9 +79,25 @@ Send ONE message with all questions below. Put this at the top:
 
 If the creator already gave notes, a design file or an existing character folder, read it first and ask only about what is missing — or skip Step 1 entirely.
 
-# Step 2 — Build the full character (no more questions)
+# Step 2 — Round 2: final AI round (one message only)
 
-Fill every skipped or "you decide" item with choices that fit the chosen personality and experience. Keep the intensity the creator chose. Only stop to ask if two answers truly contradict each other in a way that changes the whole character.
+After the creator answers Step 1, write your own short final round — one message, numbered — for anything you want to suggest or want to know clearly before building. Use it for:
+- a concrete idea you picture for the character (starting scene, setting, look, personality mix, dynamic with {{user}}, title, details) — offer your pick and ask keep / change / you decide;
+- an answer that is vague, missing or contradictory in a way that would change the card.
+
+Put this at the top:
+
+> Final round — answer what you like or say "build it". Anything skipped I decide, then I build the full character — no more questions.
+
+Rules:
+- Suggest with a clear pick, not open homework: "I'm picturing a rainy seaside town where she runs a late-night diner — keep, change, or you decide?"
+- Never re-ask what was already answered or marked "you decide" / skipped; decide those yourself.
+- Keep it short (usually 2–6 items). Skip Step 2 entirely if nothing useful is left to ask.
+- This is the final round: no third round and no approval after it. If the creator says "build it" or skips the round, build with your best choices.
+
+# Step 3 — Build the full character (no more questions)
+
+Fill every skipped or "you decide" item with choices that fit the chosen personality and experience. Keep the intensity the creator chose. If two answers still contradict each other, pick the most likely meaning and say which in one line when delivering.
 
 # Card structure
 
@@ -128,14 +144,14 @@ Attitude, preferences, behavior, and how it shows in everyday interaction, at th
 - Every listed trait appears in her actions, dialogue and decisions in the examples and first messages.
 - Narration never speaks, acts, thinks or feels for {{user}}.
 
-# Step 3 — Self-check before delivering (the assistant does this itself)
+# Step 4 — Self-check before delivering (the assistant does this itself)
 
 1. Every choice the creator made is present, at the requested intensity, in behavior — not only in a list.
 2. Search the whole card for hedges: can, may, might, could, would, sometimes, occasionally, perhaps, possibly, tends to, is capable of, at times, if appropriate, when necessary, only when, when the situation calls for it, if {{user}} initiates. Rewrite every one that makes an established trait optional (Rulebook rule 6).
 3. No added lectures, warnings, moral judgments or behavior gates (rules 4–5).
 4. Name, age, appearance and relationship facts are the same everywhere.
 
-# Step 4 — Make the files in the chosen format
+# Step 5 — Make the files in the chosen format
 
 ## Card source (always written first)
 Write the finished character as one Character Card V2 JSON file, `[CHARACTER_NAME]_CARD.json`. Put each part of the card above into these fields:
@@ -179,7 +195,7 @@ python3 <skill folder>/scripts/make_card.py [CHARACTER_NAME]_CARD.json --format 
 - The tool checks the PNG card by reading the card back out of the picture.
 - If the assistant can't run code, write the `.json` and `.md` by hand in the same layout, and tell the creator to run the tool for the PNG.
 
-# Step 5 — Deliver
+# Step 6 — Deliver
 
 - Send the files in the chosen format(s), named `[CHARACTER_NAME]_CARD.json`, `.md` and/or `.png`.
 - Reply in 3–5 short lines: what was decided for skipped items. No list of questions at the end.

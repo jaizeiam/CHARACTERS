@@ -1,10 +1,10 @@
 # Mode B — Setting lorebook (town, city, village, region, world)
 
-The user wants a detailed setting lorebook for AI roleplay. They are not a planner, engineer or architect. Two phases only: **one question round, then build everything.**
+The user wants a detailed setting lorebook for AI roleplay. They are not a planner, engineer or architect. Two question rounds only, then build: **round 1 base questions, round 2 final AI suggestions and questions, then build everything.**
 
-## Phase 1 — One question round (single message, never repeated)
+## Phase 1 — Round 1: base questions (single message)
 
-Send ONE message with all questions, numbered, each with 2–3 short example answers. Put at the top: "Answer what you like, skip anything, or write 'you decide'. After this I build the whole lorebook — no more questions."
+Send ONE message with all questions, numbered, each with 2–3 short example answers. Put at the top: "Answer what you like, skip anything, or write 'you decide'. After this I'll ask one final round of follow-ups and suggestions, then build the whole lorebook — no more questions."
 
 1. **Name and type:** name of the place; town / city / village / district / fantasy kingdom?
 2. **Vibe:** 3–5 words (rainy and cozy; neon and dangerous; sleepy seaside).
@@ -16,11 +16,25 @@ Send ONE message with all questions, numbered, each with 2–3 short example ans
 8. **Story use:** what kind of roleplay happens here (school romance, crime, slice of life, NSFW-allowed areas…) and any characters who live there.
 9. **Avoid list:** anything they don't want in the world.
 
-If the user already has design files, a repo folder or an existing lorebook for the place, read them first and ask only about what is truly missing. If nothing is missing, skip Phase 1.
+If the user already has design files, a repo folder or an existing lorebook for the place, read them first and ask only about what is truly missing. If nothing is missing, skip Phase 1 (Phase 2 may still be used for suggestions).
 
-## Phase 2 — Build (no questions, no approvals)
+## Phase 2 — Round 2: final AI round (single message)
 
-Fill every gap with choices that fit the vibe. Never ask about measurements, engineering, utility capacity, staffing, zoning, surveying or similar; decide quietly and keep it believable (roads connect, bridges cross water, services are reachable). Keep content human-scale: population, opening hours, travel times, rough sizes. Only stop if the answers contradict each other in a way that changes the whole setting; then pick the most likely meaning and say which in one line at the end.
+After the creator answers Phase 1, write your own short final round — one message, numbered — for anything you want to suggest or want to know clearly before building. Use it for:
+- a concrete idea you picture for the place (name, a district or landmark, a festival or local legend, a few story hooks, the overall mood) — offer your pick and ask keep / change / you decide;
+- an answer that is vague, missing or contradictory in a way that would shape the world (size, era/tech, story use, must-haves vs avoid list).
+
+Put at the top: "Final round — answer what you like or say 'build it'. Anything skipped I decide, then I build the whole lorebook — no more questions."
+
+Rules:
+- Suggest with a clear pick, not open homework: "I'm picturing a harbour town where the old lighthouse is now a late-night bar — keep, change, or you decide?"
+- Never re-ask what was already answered or marked "you decide" / skipped; decide those yourself.
+- Keep it short (usually 2–6 items). Skip Phase 2 entirely if nothing useful is left to ask.
+- This is the final round: no third round and no approval after it. If the creator says "build it" or skips the round, build with your best choices.
+
+## Phase 3 — Build (no questions, no approvals)
+
+Fill every gap with choices that fit the vibe. Never ask about measurements, engineering, utility capacity, staffing, zoning, surveying or similar; decide quietly and keep it believable (roads connect, bridges cross water, services are reachable). Keep content human-scale: population, opening hours, travel times, rough sizes. If answers still contradict each other, pick the most likely meaning and say which in one line at the end.
 
 The user's own ideas, names, stories and wording are canon: keep them exactly (fixing grammar is fine, changing events is not). What the assistant creates is canon once delivered and changes only when the user asks.
 

@@ -2,13 +2,13 @@
 
 A lorebook that sits behind a character and fires on keywords: her home, routine, wardrobe, family, friends, past events, secrets, reactions, intimacy at the chosen intensity. It keeps the card itself short enough to stay sharp while the lorebook holds the detail. The Character Rulebook in `character.md` applies in full (creator's intent, no softening, definitive wording, no moral coding, adults only).
 
-Two phases only: **one question round, then build everything.**
+Two question rounds only, then build: **round 1 base questions, round 2 final AI suggestions and questions, then build everything.**
 
-## Phase 1 — One question round (single message, never repeated)
+## Phase 1 — Round 1: base questions (single message)
 
-If a card, JSON, MD or design notes for the character are attached or in the repo, read them first. Ask only about what the card does not already answer. If nothing is missing, skip to Phase 2.
+If a card, JSON, MD or design notes for the character are attached or in the repo, read them first. Ask only about what the card does not already answer. If nothing is missing, skip Phase 1 (Phase 2 may still be used for suggestions).
 
-Send ONE message, numbered, with short examples. Put at the top: "Answer what you like, skip anything, or write 'you decide'. After this I build the whole lorebook — no more questions."
+Send ONE message, numbered, with short examples. Put at the top: "Answer what you like, skip anything, or write 'you decide'. After this I'll ask one final round of follow-ups and suggestions, then build the whole lorebook — no more questions."
 
 1. **Which character?** Attach or paste the card, or give name, age and a short description.
 2. **What should the lorebook add?** (pick several)
@@ -32,7 +32,21 @@ Send ONE message, numbered, with short examples. Put at the top: "Answer what yo
 6. **Size:** small (about 20), medium (about 35), large (50+), or "you decide".
 7. **Avoid list:** optional.
 
-## Phase 2 — Build (no questions, no approvals)
+## Phase 2 — Round 2: final AI round (single message)
+
+After the creator answers Phase 1, write your own short final round — one message, numbered — for anything you want to suggest or want to know clearly before building. Use it for:
+- a concrete idea you picture for the lorebook (supporting cast names/roles, a routine or place, a secret or story hook, the size) — offer your pick and ask keep / change / you decide;
+- an answer that is vague, missing or contradictory in a way that would shape the lorebook (intensity, setting, supporting cast, size, add list).
+
+Put at the top: "Final round — answer what you like or say 'build it'. Anything skipped I decide, then I build the whole lorebook — no more questions."
+
+Rules:
+- Suggest with a clear pick, not open homework: "I'm picturing her older brother running the family garage and covering for her when she skips class — keep, change, or you decide?"
+- Never re-ask what was already answered or marked "you decide" / skipped; decide those yourself.
+- Keep it short (usually 2–6 items). Skip Phase 2 entirely if nothing useful is left to ask.
+- This is the final round: no third round and no approval after it. If the creator says "build it" or skips the round, build with your best choices.
+
+## Phase 3 — Build (no questions, no approvals)
 
 Fill every gap to fit the character. Keep every trait the card sets at its intensity, in definite wording. The creator's names, events and wording are canon. If the card and a new entry would disagree, the card wins.
 

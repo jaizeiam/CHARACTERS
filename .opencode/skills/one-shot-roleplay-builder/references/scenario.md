@@ -4,11 +4,11 @@ The bot is the game master, not one character. It is uploaded through Janitor AI
 
 Read `scenario-template.md` (the creator's layout) before building, and follow its section order and headings. Also read the Character Rulebook at the end of `character.md`; rules 1–7 apply to every cast member and both engines.
 
-## Step 1 — One question round (one message only)
+## Step 1 — Round 1: base questions (one message only)
 
 Put this at the top:
 
-> Answer what you like, pick letters (more than one is fine), write your own, or say "you decide". After this I build the full scenario — no more questions.
+> Answer what you like, pick letters (more than one is fine), write your own, or say "you decide". After this I'll ask one final round of follow-ups and suggestions, then build the full scenario — no more questions.
 
 1. **Scenario title:**
 2. **Premise:** what changed or what is happening, in a sentence or two.
@@ -25,7 +25,23 @@ Put this at the top:
 
 If the creator already gave notes or files, read them first and ask only about what is missing. If nothing is missing, build.
 
-## Step 2 — Build (no more questions)
+## Step 2 — Round 2: final AI round (one message only)
+
+After the creator answers Step 1, write your own short final round — one message, numbered — for anything you want to suggest or want to know clearly before building. Use it for:
+- a concrete idea you picture for the scenario (premise twist, a cast member or two, starting scene, factions, title, tone, opening situation) — offer your pick and ask keep / change / you decide;
+- an answer that is vague, missing or contradictory in a way that would change the scenario (for example {{user}}'s role, intimacy, pacing or cast size).
+
+Put this at the top:
+
+> Final round — answer what you like or say "build it". Anything skipped I decide, then I build the full scenario — no more questions.
+
+Rules:
+- Suggest with a clear pick, not open homework: "I'm picturing the station sealed off by the storm, with one train still unaccounted for — keep, change, or you decide?"
+- Never re-ask what was already answered or marked "you decide" / skipped; decide those yourself.
+- Keep it short (usually 2–6 items). Skip Step 2 entirely if nothing useful is left to ask.
+- This is the final round: no third round and no approval after it. If the creator says "build it" or skips the round, build with your best choices.
+
+## Step 3 — Build (no more questions)
 
 Fill every gap to fit the premise and experience. Keep the chosen intensity.
 
@@ -37,11 +53,11 @@ Fill every gap to fit the premise and experience. Keep the chosen intensity.
 - 4–6 example dialogues, 150–350 words each, and 3 first messages, 300–600 words each.
 - Public description (2–3 sentences, no spoilers) and 5–10 tags.
 
-## Step 3 — Self-check
+## Step 4 — Self-check
 
-Run the "Final checks before upload" list in `scenario-template.md`, plus the hedge search in `character.md` Step 3.
+Run the "Final checks before upload" list in `scenario-template.md`, plus the hedge search in `character.md` Step 4.
 
-## Step 4 — Make the files
+## Step 5 — Make the files
 
 Write `[TITLE]_CARD.json` as Character Card V2:
 
@@ -61,6 +77,6 @@ Write `[TITLE]_CARD.json` as Character Card V2:
 
 Then run `python3 <skill folder>/scripts/make_card.py [TITLE]_CARD.json --format json md png` with only the chosen formats. Files are named after the title.
 
-## Step 5 — Deliver
+## Step 6 — Deliver
 
 Send the files. Reply in 3–5 short lines: cast, what was decided for skipped items. No questions at the end.
