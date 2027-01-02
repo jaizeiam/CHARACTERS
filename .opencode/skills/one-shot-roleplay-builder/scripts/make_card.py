@@ -46,9 +46,30 @@ def safe_name(name):
     return re.sub(r"[^A-Za-z0-9 _.-]", "", name).strip().replace(" ", "_").upper() or "CHARACTER"
 
 
+def file_label(card):
+    """Scenario cards are all named Narrator, so their files use the title."""
+    d = card["data"]
+    ext = d.get("extensions", {})
+    if ext.get("card_type") == "scenario":
+        return ext.get("title") or d["name"]
+    return d["name"]
+
+
 def to_md(card):
     d = card["data"]
     ext = d.get("extensions", {})
+    if ext.get("card_type") == "scenario":
+        out = [f"# {ext.get('title', d['name'])}", "",
+               f"**CHARACTER NAME:** {d['name']}", "**CARD TYPE:** Scenario Card",
+               f"**short definition:** \"{d['personality']}\"", "",
+               d["scenario"].strip(), "", d["description"].strip(), "",
+               "## example_dialogues", d["mes_example"].strip(), "",
+               "## First Messages", "", "### First message 1", d["first_mes"].strip()]
+        for i, g in enumerate(d["alternate_greetings"], 2):
+            out += ["", f"### First message {i}", g.strip()]
+        out += ["", "## Public Description", d["creator_notes"].strip(), "",
+                "**Tags:** " + ", ".join(d["tags"]), ""]
+        return "\n".join(out)
     out = [f"**TITLE**: {ext.get('title', d['name'])}", "",
            f"**short definition:** \"{d['personality']}\"", "",
            "## scenario", d["scenario"].strip(), "",
@@ -89,7 +110,7 @@ def main():
     card = load_card(a.card)
     out = a.out or os.path.dirname(os.path.abspath(a.card))
     os.makedirs(out, exist_ok=True)
-    base = os.path.join(out, safe_name(card["data"]["name"]) + "_CARD")
+    base = os.path.join(out, safe_name(file_label(card)) + "_CARD")
 
     if "json" in a.format:
         with open(base + ".json", "w", encoding="utf-8") as f:
