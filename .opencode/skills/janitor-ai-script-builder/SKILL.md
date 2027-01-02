@@ -33,7 +33,11 @@ The script system was rebuilt. `references/docs/` holds the official pages as of
 | Mini-games / AI-triggered ones | games.md / the-director.md |
 | Audio / phone / bot speaks first | sound.md / story-phone.md / moments.md |
 
-Not included: the reference, recipes, testing and first-script pages. If a script needs a field that isn't in these files, ask for that page.
+`references/docs/reference.md` lists every `context` field, setting and `game` method (pictures: `game.image(name)`, with the name in the game's `assets`). Also there: recipes.md (tested official snippets), limits.md (every size and count), troubleshooting.md and what-a-script-can-see.md (privacy). The testing, publishing and first-script pages are not included.
+
+The pages disagree on audio: sound.md says you can't upload your own files, while limits.md and troubleshooting.md describe audio uploads. Have the user check Assets.
+
+A custom status card is a game with `show: true` and no buttons: HTML and CSS drawn by `game.render`. The user confirmed it works in a proxy chat on their phone (2027-01-02), as do the built-in trackers.
 
 ## Rules that matter most
 
